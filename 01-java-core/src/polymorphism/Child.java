@@ -8,4 +8,8 @@ class Child extends Parent {
     public void show() {
         System.out.println("Child Instance");
     }
+	public void calculate(int i) {
+		// TODO Auto-generated method stub
+		
+	}
 }
