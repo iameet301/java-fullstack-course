@@ -156,7 +156,7 @@ public class crud_collable {
 	             ResultSet rs = cs.executeQuery()) {
 
 	            System.out.println("==============================================================");
-	            System.out.printf("%-6s %-18s %-15s %-15s%n", "ID", "Name", "City", "Department");
+	     
 	            System.out.println("--------------------------------------------------------------");
 
 	            boolean hasRows = false;
