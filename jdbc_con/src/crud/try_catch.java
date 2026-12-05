@@ -16,7 +16,7 @@ public class try_catch {
 				){
 			while (rs.next()) {
 				System.out.println(rs.getInt(1) + " " + rs.getString(2));
-				
+				//hi
 			}
 		}
 	
