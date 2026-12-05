@@ -29,7 +29,7 @@ public class Test {
 		//Stud stud=session.get(Stud.class,1);
 		//stud.setName("haapy");
 		//session.merge(stud);
-		//transaction.commit();87
+		//transaction.commit();
 		
 		//delete
 		
