@@ -9,6 +9,6 @@ public class classSynchronizedBankDemo {
         Thread user2 = new Thread(() -> sharedAccount.withdraw("User-B (UPI)", 800));
 
         user1.start();
-        user2.start();
+        user2.start();//
     }
 }
