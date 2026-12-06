@@ -31,7 +31,7 @@ public class Test {
 				resultSet.absolute(1);
 				
 			} catch (SQLException e) {
-				// TODO Auto-generated catch block
+				// TODO Auto-generated catch blockl
 				e.printStackTrace();
 			}
 			
