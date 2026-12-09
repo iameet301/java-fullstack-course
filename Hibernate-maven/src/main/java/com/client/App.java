@@ -108,6 +108,7 @@ public class App {
 
                 case 5 : System.out.println("Exiting...");
 
+  
                 default : System.err.println("Invalid choice");
             }
 
