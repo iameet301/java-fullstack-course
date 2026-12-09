@@ -17,7 +17,7 @@
         <property name="hibernate.format_sql">true</property>
 
         <!-- 3. Mapping Your Entity Class -->
-        <mapping class="com.entity.Student"/>
-
+        <mapping class="com.entity.Capital"/>
+		<mapping class="com.entity.State"/>
     </session-factory>
 </hibernate-configuration>
