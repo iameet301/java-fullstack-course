@@ -31,7 +31,7 @@ public class Test {
         List<Subject> listOfSubjects = Arrays.asList(subject1, subject2, subject3);
 
         Student student1 = new Student();
-        student1.setStudentName("Meet");
+        student1.setStudentName("Meet");//
         student1.setSubjects(listOfSubjects);
 
         Student student2 = new Student();
