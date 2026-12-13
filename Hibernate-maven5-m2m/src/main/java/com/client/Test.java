@@ -48,7 +48,7 @@ public class Test {
         subject2.setStudents(listOfStudents);
         subject3.setStudents(listOfStudents);
 
-        // Save all students so each student row and join-table link is persisted
+        
         session.persist(student1);
         session.persist(student2);
         session.persist(student3);
