@@ -22,7 +22,7 @@ public class Test {
         Subject subject1 = new Subject();
         subject1.setSubjectName("Java");
 
-        Subject subject2 = new Subject();
+        Subject subject2 = new Subject();//
         subject2.setSubjectName("Hibernate");
 
         Subject subject3 = new Subject();
