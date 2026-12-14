@@ -44,7 +44,7 @@ public class Test {
 
         List<Student> listOfStudents = Arrays.asList(student1, student2, student3);
 
-        subject1.setStudents(listOfStudents);//
+        subject1.setStudents(listOfStudents);
         subject2.setStudents(listOfStudents);
         subject3.setStudents(listOfStudents);
 
