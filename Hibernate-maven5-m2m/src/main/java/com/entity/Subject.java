@@ -43,7 +43,7 @@ public class Subject {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private int subjectId;
 
-    private String subjectName;
+    private String subjectName;//
 
     @ManyToMany(cascade = CascadeType.ALL, mappedBy = "subjects")
     private List<Student> students = new ArrayList<>();
